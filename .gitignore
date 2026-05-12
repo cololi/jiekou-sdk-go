@@ -1,0 +1,25 @@
+# Binaries / build output
+*.exe
+*.test
+*.out
+/bin/
+/dist/
+
+# Go cache
+/vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Env
+.env
+.env.local
+
+# Claude Code workspace state
+/.claude/
